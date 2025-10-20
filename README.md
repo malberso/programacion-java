@@ -1,6 +1,6 @@
 # Instalación
 
-El presente documento es una guía para la instalación de este tema de Jekyll del que se puede ver una [demo](https://victorponz.github.io/Ciberseguridad-PePS/)
+El presente documento es una guía para la instalación de este tema de Jekyll del que se puede ver una [demo]([https://victorponz.github.io/programacion-java/](https://victorponz.github.io/programacion-java/))
 
 Sigue los siguientes pasos:
 
